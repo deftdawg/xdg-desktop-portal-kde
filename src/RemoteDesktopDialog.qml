@@ -26,7 +26,7 @@ PWD.SystemDialog {
         }
         QQC2.CheckBox {
             id: allowRestoreItem
-            checked: true
+            checked: false
             text: i18n("Allow restoring on future sessions")
         }
     }
